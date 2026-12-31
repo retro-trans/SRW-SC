@@ -2,7 +2,7 @@ from inventory import *
 from PIL import Image,ImageDraw
 import numpy as np,string
 from functools import lru_cache
-version='0.1.33'
+version='0.8.0'
 import os
 target=Path(os.environ.get('SC_OUTPUT','work/output'))/f'SC-en-{version}.iso'
 disc=json.loads(Path('docs/disc.json').read_text())
@@ -307,13 +307,3 @@ if __name__=='__main__':
                 f.seek(off)
                 assert f.read(len(new))==new
         print(target)
-
-
-
-
-
-
-
-
-
-

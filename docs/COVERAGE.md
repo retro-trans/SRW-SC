@@ -1,4 +1,6 @@
-# English test patch 0.1.33
+# English patch 0.8.0
+
+The [release image](verified-0.8.0.json) matches the [0.1.33 test image](verified-0.1.33.json) byte for byte. Emulator evidence below retains the build numbers used during testing.
 
 Build 0.1.33 changes the [bonus results labels](../work/ui/results33/raw/198.png) only. The full dialogue screen comparison below is from 0.1.31.
 

@@ -1,4 +1,4 @@
-# Scramble Commander English 0.1.33
+# Scramble Commander English 0.8.0
 
 The only accepted input is the 3,722,510,336-byte Japanese PS2 disc SLPS-25296, SYSTEM.CNF 1.03, NTSC, volume SUPERROBOTWARS_SCRAMBLECOMMANDER. The SHA-256 recorded locally is bb89a0b141801649dffacb0d0936d2e06761644591187bd068224dd213b69789. No independent dump comparison has been made.
 
@@ -21,7 +21,7 @@ To apply just the patch with xdelta3 3.2.0, use a new output filename outside th
 
 ```powershell
 $source = (Get-ChildItem -File *.iso).FullName
-xdelta3.exe -d -s $source work/output/SC-en-0.1.33.xdelta work/source/test.iso
+xdelta3.exe -d -s $source work/output/SC-en-0.8.0.xdelta work/source/test.iso
 Get-FileHash work/source/test.iso
 ```
 
@@ -31,11 +31,11 @@ Run inventory and catalog first. Inventory creates the local working directories
 
 Review for meaning, then voice and clarity, then spelling and fit. Run strip_jp.py before committing. It exports any local unsuffixed working JSON into .en.json and can overwrite direct edits if both copies exist. Keep one authoritative copy. Only English exports belong in version control.
 
-verify.py records the hash of the patch it creates. xdelta3 stores path names in the header, so compare the output ISO with the versioned reference manifest. The checkout test with input.iso reproduced the reference ISO byte for byte.
+verify.py records the hash of the patch it creates. The release encoder disables the application header to omit file paths. Compare hashes against the versioned reference manifest. The checkout test with input.iso reproduced the reference ISO byte for byte.
 
 ## Bonus screen regression
 
-Run `py -3.11 tools/check_results.py work/ui/results33/raw/198.png` on the settled Chapter 1 results. The test decodes the texture and both sets of sprite coordinates from the ISO, checks each row against its moving version and checks the visible left edges and score alignment in PCSX2. The original local QA run used HP assists. Emulator states, cards and local run logs are excluded from the repository. The full dialogue screen pass below was performed on 0.1.31. Dialogue data and fonts are unchanged in 0.1.33.
+Run `py -3.11 tools/check_results.py work/ui/results33/raw/198.png` on the settled Chapter 1 results. The test decodes the texture and both sets of sprite coordinates from the ISO, checks each row against its moving version and checks the visible left edges and score alignment in PCSX2. The original local QA run used HP assists. Emulator states, cards and local run logs are excluded from the repository. The full dialogue screen pass below was performed on 0.1.31. Dialogue data and fonts are unchanged in 0.8.0.
 
 ## Inventory and debugging
 
@@ -66,7 +66,7 @@ Identical English strings may share a compact packet within the same display slo
 
 Graphics builds use Pillow and Source Sans 3 Bold from tools/fonts/source-sans-3. Keep the accompanying LICENSE.md with the fonts and include it with any distributed patch. tools/texture.py remaps 4-bit PS2 pages loaded by 32-bit transfers. tools/labels.py checks the inverse mapping, writes in-place labels and repoints roster UV rectangles. Original sprite counts and packet sizes stay fixed. Extra parts use degenerate quads. Test these and the new texture coordinates on physical hardware.
 
-For a separate build directory, set SC_OUTPUT before calling build.py, inspect_build.py and verify.py. The directory must exist. To reconstruct the staff roll, run py -3.11 tools/credits.py work/output/SC-en-0.1.33.iso.
+For a separate build directory, set SC_OUTPUT before calling build.py, inspect_build.py and verify.py. The directory must exist. To reconstruct the staff roll, run py -3.11 tools/credits.py work/output/SC-en-0.8.0.iso.
 
 For QA only, use --card before the test name in tools/play.py. This selects the project's work/emulator/qa-card folder. The BIOS format attempt failed in the runner, so a new blank 8 MB image was created with mymcplus 3.0.5 there. Never substitute a personal card. The runner remains muted. docs/mission1.txt uses the default no-card path. Each dump adds a RAM snapshot and emulator state.
 

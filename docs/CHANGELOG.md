@@ -1,4 +1,8 @@
-# Local English test builds
+# English translation changelog
+
+## 0.8.0
+
+First public English patch for the Japanese PS2 disc SLPS-25296. Includes all 9,923 identified messages, menu and battle text, translated graphics and credits. The English ISO matches local test build 0.1.33 byte for byte. The full xdelta omits local filenames and supports Retro Trans Automatic. No earlier public version or incremental patch exists.
 
 ## Repository setup
 

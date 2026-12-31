@@ -24,7 +24,7 @@ def verify():
     if len(sys.argv)>1:
         exe=sys.argv[1]
         delta=target.with_suffix('.xdelta')
-        subprocess.run([exe,'-f','-e','-S','none','-s',iso,target,delta],check=True)
+        subprocess.run([exe,'-f','-e','-D','-A','-S','none','-s',iso,target,delta],check=True)
         with tempfile.TemporaryDirectory(dir='work/source') as tmp:
             test=Path(tmp)/'clean-test.iso'
             subprocess.run([exe,'-d','-s',iso,delta,test],check=True)

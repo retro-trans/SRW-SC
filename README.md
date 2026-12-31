@@ -8,31 +8,29 @@ Help proofread the dialogue, check staff name spellings, or test a mission on a 
 
 ## Play it
 
-**No patch has been published yet.** Local test build 0.1.33 includes the story, menus, battle messages, translated graphics and credits. The [results screen](work/ui/results33/raw/198.png) shows the latest alignment changes.
+[English patch v0.8.0](https://github.com/retro-trans/SRW-SC/releases/tag/v0.8.0) includes the story, menus, battle messages, translated graphics and credits. The [results screen](work/ui/results33/raw/198.png) shows the latest alignment changes.
 
 ### Apply
 
-The following file is generated locally by the build tools. Supply your own clean, uncompressed ISO. Other editions and previously patched images are unsupported.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), open **Automatic**, refresh the catalog, choose your clean ISO and apply the latest English patch to a new file. Supply your own clean, uncompressed ISO. Other editions and previously patched images are unsupported.
 
-| Source | Reference patch | Format |
+| Source | Release patch | Format |
 | --- | --- | --- |
-| Japanese PS2 disc SLPS-25296, 3,722,510,336 bytes | `SC-en-0.1.33.xdelta` | xdelta3 |
+| Japanese PS2 disc SLPS-25296, 3,722,510,336 bytes | [SC-en-0.8.0.xdelta](https://github.com/retro-trans/SRW-SC/releases/download/v0.8.0/SC-en-0.8.0.xdelta) | xdelta3 |
 
-With xdelta3 3.2.0 on your PATH, put the clean ISO and generated patch together in a separate directory, name the source `input.iso`, and use PowerShell.
+With xdelta3 3.2.0 on your PATH, put the clean ISO and downloaded patch together in a separate directory, name the source `input.iso`, and use PowerShell.
 
 ```powershell
 Get-FileHash input.iso -Algorithm SHA256
-xdelta3.exe -d -s input.iso SC-en-0.1.33.xdelta SC-en-0.1.33.iso
-Get-FileHash SC-en-0.1.33.iso -Algorithm SHA256
+xdelta3.exe -d -s input.iso SC-en-0.8.0.xdelta SC-en-0.8.0.iso
+Get-FileHash SC-en-0.8.0.iso -Algorithm SHA256
 ```
 
 | File | SHA-256 |
 | --- | --- |
 | Clean ISO | `bb89a0b141801649dffacb0d0936d2e06761644591187bd068224dd213b69789` |
-| Reference patch | `bc68b350681d1ae1cbacf725502b2555221ad22076ffc0be08163626e9c87d4a` |
+| Release patch | `567cd165a4121c2764bba45ccebc6dc31981383f7476c2b9a005c09e2865290e` |
 | English ISO | `51c9ae73cbde1f154538e10f3f29412eb5496b374701e08aba5bd37dc651daeb` |
-
-xdelta3 includes filenames in the patch header. A local rebuild with different paths can produce a different patch hash. Compare the decoded English ISO to the reference above.
 
 Back up your memory card. Tests used isolated cards in PCSX2. Compatibility with every existing save is unverified. Boot the patched disc fresh to avoid restoring old code or graphics from an emulator state.
 
