@@ -1,0 +1,566 @@
+{
+ "0": [
+  [
+   216326560,
+   782362656
+  ],
+  "Above the Pacific"
+ ],
+ "2": [
+  [
+   217917008,
+   781686800
+  ],
+  "Photon Power Lab, Mt. Fuji"
+ ],
+ "4": [
+  [
+   220614352,
+   781717520
+  ],
+  "Above Yakutsk, Siberia"
+ ],
+ "6": [
+  [
+   228298192,
+   781840400
+  ],
+  "Machine Land, Dinosaur Empire"
+ ],
+ "7": [
+  [
+   230648144,
+   781809680
+  ],
+  "New Saotome Lab, Mt. Asama"
+ ],
+ "9": [
+  [
+   249099920,
+   781871120
+  ],
+  "Nambara Connection"
+ ],
+ "11": [
+  [
+   257385616,
+   781901840
+  ],
+  "Mutropolis Science Fortress"
+ ],
+ "12": [
+  [
+   262531024,
+   781932560
+  ],
+  "Tokyo-3"
+ ],
+ "13": [
+  [
+   263396176,
+   781963280
+  ],
+  "NERV HQ, Geofront"
+ ],
+ "14": [
+  [
+   265282064,
+   781994000
+  ],
+  "Barao Temple, Demon Empire"
+ ],
+ "16": [
+  [
+   269913552,
+   782024720
+  ],
+  "Federation Far East Base"
+ ],
+ "19": [
+  [
+   274098448,
+   782055440
+  ],
+  "Asteroid Axis"
+ ],
+ "20": [
+  [
+   275111584,
+   782086176
+  ],
+  "Zeon Remnants, Asia Camp 4"
+ ],
+ "21": [
+  [
+   275141376,
+   782115968
+  ],
+  "Underground Hangar"
+ ],
+ "24": [
+  [
+   289203424,
+   782178336
+  ],
+  "Western Desert, North America"
+ ],
+ "25": [
+  [
+   289233216,
+   782208128
+  ],
+  "OZ Base, Mobile Doll Hangar"
+ ],
+ "34": [
+  [
+   377294800,
+   782301200
+  ],
+  "Pacific Seabed"
+ ],
+ "35": [
+  [
+   380859088,
+   782331920
+  ],
+  "Great Cavern, Mycenaean Empire"
+ ],
+ "75": [
+  [
+   487731088,
+   781748240
+  ],
+  "Pacific, 17 km NE of the structure"
+ ],
+ "76": [
+  [
+   489699088,
+   781778960
+  ],
+  "Undersea Fortress Bood"
+ ],
+ "78": [
+  [
+   523855312,
+   782147600
+  ],
+  "Airborne Fortress Branble"
+ ],
+ "79": [
+  [
+   570858400,
+   782239776
+  ],
+  "Titans Fleet"
+ ],
+ "80": [
+  [
+   570888192,
+   782269568
+  ],
+  "Flagship Dogosse Giar"
+ ],
+ "3": [
+  [
+   220307472,
+   782413840
+  ],
+  "Machine Gods, Scramble!",
+  "Chapter 1"
+ ],
+ "5": [
+  [
+   227764240,
+   782446608
+  ],
+  "Gundams Assemble",
+  "Chapter 2"
+ ],
+ "8": [
+  [
+   248776720,
+   782479376
+  ],
+  "The Dinosaurs Rejoice",
+  "Chapter 3"
+ ],
+ "10": [
+  [
+   256653328,
+   782512144
+  ],
+  "An Alien Alliance",
+  "Chapter 4"
+ ],
+ "15": [
+  [
+   269492240,
+   782544912
+  ],
+  "The Four Giants",
+  "Chapter 5"
+ ],
+ "17": [
+  [
+   273790992,
+   782577680
+  ],
+  "The Sword's Sheath",
+  "Chapter 6"
+ ],
+ "22": [
+  [
+   281667600,
+   782610448
+  ],
+  "Return of the Red Comet",
+  "Chapter 7"
+ ],
+ "23": [
+  [
+   286083088,
+   782643216
+  ],
+  "Photon Power Lab in Peril",
+  "Chapter 8"
+ ],
+ "26": [
+  [
+   295591952,
+   782675984
+  ],
+  "The Puppet",
+  "Chapter 9"
+ ],
+ "27": [
+  [
+   302231568,
+   782708752
+  ],
+  "A City Stands Still",
+  "Chapter 10"
+ ],
+ "28": [
+  [
+   313679888,
+   782741520
+  ],
+  "Angels Appear",
+  "Chapter 11"
+ ],
+ "29": [
+  [
+   322492432,
+   782774288
+  ],
+  "Prince of Darkness",
+  "Chapter 12"
+ ],
+ "30": [
+  [
+   330287120,
+   782807056
+  ],
+  "A Nightmare Takes Shape",
+  "Chapter 13"
+ ],
+ "31": [
+  [
+   342650896,
+   782839824
+  ],
+  "Forces Unite",
+  "Chapter 14"
+ ],
+ "32": [
+  [
+   355577872,
+   782872592
+  ],
+  "Berserk",
+  "Chapter 15"
+ ],
+ "33": [
+  [
+   376774672,
+   782905360
+  ],
+  "An Old Feud",
+  "Chapter 16"
+ ],
+ "36": [
+  [
+   390035472,
+   782938128
+  ],
+  "A Shard of the Sword",
+  "Chapter 17"
+ ],
+ "37": [
+  [
+   399837200,
+   782970896
+  ],
+  "Destroy Earth",
+  "Chapter 18"
+ ],
+ "38": [
+  [
+   418025488,
+   783003664
+  ],
+  "The Titans Fall",
+  "Chapter 19"
+ ],
+ "39": [
+  [
+   434288656,
+   783036432
+  ],
+  "Earth's Light and Shadow",
+  "Chapter 20"
+ ],
+ "40": [
+  [
+   451549200,
+   783069200
+  ],
+  "Wings of Death",
+  "Chapter 21"
+ ],
+ "41": [
+  [
+   465901584,
+   783101968
+  ],
+  "Last One Standing",
+  "Finale"
+ ],
+ "43": [
+  [
+   486107152,
+   763512848
+  ],
+  "Destroy the Mechanical Beasts!"
+ ],
+ "44": [
+  [
+   486137872,
+   763543568
+  ],
+  "Find and destroy the enemy MS!"
+ ],
+ "45": [
+  [
+   486199312,
+   757561360
+  ],
+  "Stop Bado at the south edge!"
+ ],
+ "46": [
+  [
+   486230032,
+   486414352,
+   763605008
+  ],
+  "Defeat the alien forces!"
+ ],
+ "47": [
+  [
+   486260752,
+   763635728
+  ],
+  "Destroy the Fossil Beasts!"
+ ],
+ "48": [
+  [
+   486291472,
+   763482128
+  ],
+  "Destroy all enemy units!"
+ ],
+ "49": [
+  [
+   486322192,
+   763666448
+  ],
+  "Find and defeat both commanders!"
+ ],
+ "50": [
+  [
+   486352928,
+   763697184
+  ],
+  "Stop the Beasts! Defend the lab!"
+ ],
+ "51": [
+  [
+   486382720,
+   763726976
+  ],
+  "Keep foes off the north edge!"
+ ],
+ "52": [
+  [
+   486445072,
+   763758608
+  ],
+  "Defeat the OZ Mobile Dolls!"
+ ],
+ "53": [
+  [
+   486475792,
+   763789328
+  ],
+  "Beat the Warrior Beasts in time!"
+ ],
+ "54": [
+  [
+   486537232,
+   763820048
+  ],
+  "Defeat Sachiel, the Third Angel!"
+ ],
+ "55": [
+  [
+   486567952,
+   763850768
+  ],
+  "Defeat Shamshel, the Fourth Angel!"
+ ],
+ "56": [
+  [
+   486598672,
+   763881488
+  ],
+  "Defeat Zeruel, the 14th Angel!"
+ ],
+ "57": [
+  [
+   486629392,
+   763912208
+  ],
+  "Beat the enemy MS in time!"
+ ],
+ "58": [
+  [
+   486660112,
+   763942928
+  ],
+  "Defeat Sharkin!"
+ ],
+ "59": [
+  [
+   486690832,
+   763973648
+  ],
+  "Destroy the Apsaras!"
+ ],
+ "60": [
+  [
+   486721568,
+   764004384
+  ],
+  "Defeat General Dangel!"
+ ],
+ "61": [
+  [
+   486751360,
+   757592080,
+   764034176
+  ],
+  "Keep foes off the east edge!"
+ ],
+ "62": [
+  [
+   486782992,
+   764065808
+  ],
+  "Subdue the EVA! Leave 1-1,999 HP!"
+ ],
+ "63": [
+  [
+   486813712,
+   764096528
+  ],
+  "Defeat Haman in time!"
+ ],
+ "64": [
+  [
+   486844432,
+   764127248
+  ],
+  "Defeat the Dark General!"
+ ],
+ "65": [
+  [
+   486875152,
+   764157968
+  ],
+  "Defeat the Fragment!"
+ ],
+ "66": [
+  [
+   486905872,
+   764188688
+  ],
+  "Defeat the Dark General and Fragment!"
+ ],
+ "67": [
+  [
+   486936592,
+   764219408
+  ],
+  "Clear the canyon in time!"
+ ],
+ "68": [
+  [
+   486967312,
+   764250128
+  ],
+  "Defeat Shapiro!"
+ ],
+ "69": [
+  [
+   486998032,
+   764280848
+  ],
+  "Defeat 50 enemies in time!"
+ ],
+ "70": [
+  [
+   487028752,
+   764311568
+  ],
+  "Destroy the battleship Dai!"
+ ],
+ "71": [
+  [
+   487059472,
+   764342288
+  ],
+  "Defeat the MP EVAs and Scirocco!"
+ ],
+ "72": [
+  [
+   487090192,
+   764373008
+  ],
+  "Defeat the Swordian Guard!"
+ ],
+ "73": [
+  [
+   487120912,
+   764403728
+  ],
+  "Defeat every wave of enemies!"
+ ],
+ "81": [
+  [
+   486168592,
+   486506512,
+   763574288
+  ],
+  "Destroy the Mechasauruses!"
+ ]
+}

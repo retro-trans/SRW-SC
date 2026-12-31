@@ -1,0 +1,14 @@
+{
+ "0": "Pick a unit to assign.\n# Disband team",
+ "1": "Choose a team for this unit.",
+ "2": "Pick an upgrade.\nUse [] to set its level.",
+ "3": "Choose your EVA's equipment\nfor this mission.",
+ "10": "Deploy your units.\nPick a unit to place on the map.",
+ "11": "Choose a starting point.",
+ "20": "Take up to 5 items.\n# Remove item",
+ "30": "Pick an item to make.",
+ "31": "Set quantity.\n# Cancel production",
+ "40": "Next briefing.",
+ "41": "Previous briefing.",
+ "42": "End briefing and go to the save screen."
+}

@@ -1,0 +1,107 @@
+{
+ "DATA05-051cb0e0": [
+  0.9123,
+  "lower",
+  "timing29/78"
+ ],
+ "DATA05-051cb9b0": [
+  0.8962,
+  "lower",
+  "timing29/100"
+ ],
+ "DATA05-051cc370": [
+  0.8789,
+  "upper",
+  "timing29/112"
+ ],
+ "DATA05-051cd0f0": [
+  0.9067,
+  "lower",
+  "timing29/121"
+ ],
+ "DATA05-051cd420": [
+  0.8704,
+  "upper",
+  "timing29/142"
+ ],
+ "DATA05-051ce100": [
+  0.9088,
+  "lower",
+  "timing29/153"
+ ],
+ "DATA05-051ce660": [
+  0.895,
+  "upper",
+  "timing29/163"
+ ],
+ "DATA05-051ceb20": [
+  0.9059,
+  "lower",
+  "timing29/182"
+ ],
+ "DATA05-051ceea0": [
+  0.896,
+  "upper",
+  "timing29/191"
+ ],
+ "DATA05-051cf1d0": [
+  0.8873,
+  "upper",
+  "timing29/199"
+ ],
+ "DATA05-051cf4b0": [
+  0.8909,
+  "lower",
+  "timing29/204"
+ ],
+ "DATA05-051cf6a0": [
+  0.8875,
+  "upper",
+  "timing29/247"
+ ],
+ "DATA05-051cfe80": [
+  0.889,
+  "upper",
+  "timing29/261"
+ ],
+ "DATA05-051d0200": [
+  0.9071,
+  "lower",
+  "timing29/264"
+ ],
+ "DATA05-051d0440": [
+  0.8931,
+  "lower",
+  "timing29/273"
+ ],
+ "DATA05-051d0770": [
+  0.8945,
+  "lower",
+  "timing29/290"
+ ],
+ "DATA05-051d0a00": [
+  0.8723,
+  "upper",
+  "timing29/305"
+ ],
+ "DATA05-051d1410": [
+  0.8861,
+  "upper",
+  "timing29/324"
+ ],
+ "DATA05-051d1a10": [
+  0.9012,
+  "lower",
+  "timing29/344"
+ ],
+ "DATA05-051d21a0": [
+  0.9045,
+  "lower",
+  "timing29/380"
+ ],
+ "DATA05-051d2570": [
+  0.9025,
+  "lower",
+  "timing29/389"
+ ]
+}

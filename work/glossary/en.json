@@ -1,0 +1,112 @@
+{
+  "policy": "Use familiar given names among pilots. Preserve military rank on formal calls and Professor for Yumi. Omit routine Japanese honorifics.",
+  "terms": {
+    "スロット": "Slot",
+    "メモリーカード（ＰＳ２）": "PS2 memory card",
+    "セーブ": "Save",
+    "ロード": "Load",
+    "上書き": "Overwrite",
+    "フォーマット": "Format",
+    "通信": "Comms",
+    "決定": "OK",
+    "初期設定": "Defaults",
+    "ファーイースト・アルファ": "Far East Alpha",
+    "ブルーロビン": "Blue Robin",
+    "ソーディアン": "Swordian",
+    "光子力研究所": "Photon Power Lab",
+    "機械獣": "Mechanical Beast",
+    "ミケーネ帝国": "Mycenaean Empire",
+    "ムゲ軍": "Muge forces",
+    "キャンベル星軍": "Campbell forces",
+    "ティターンズ": "Titans",
+    "アウドムラ": "Audhumla",
+    "使徒": "Angel",
+    "ネルフ": "NERV",
+    "エゥーゴ": "AEUG",
+    "カラバ": "Karaba",
+    "エネルギー遮断領域": "energy suppression field",
+    "ブード": "Bood",
+    "あしゅら男爵": "Baron Ashura",
+    "グレートマジンガー": "Great Mazinger",
+    "マジンガーZ": "Mazinger Z",
+    "シース": "Sheath",
+    "恐竜帝国": "Dinosaur Empire",
+    "妖魔帝国": "Demon Empire",
+    "方舟": "Ark",
+    "メカザウルス": "Mechasaurus",
+    "ゴール": "Gore",
+    "ガレリィ": "Galeli",
+    "ライディーン": "Reideen",
+    "ダンクーガ": "Dancouga",
+    "ゲッターロボ": "Getter Robo",
+    "自動援護": "Auto Aid",
+    "交戦回避": "Avoid",
+    "足止め": "Pin",
+    "索敵": "Scout"
+  },
+  "characters": [
+    [
+      "弓教授",
+      "Professor Yumi",
+      "Prof. Yumi",
+      "male",
+      "Lab director and concerned father. Formal reports, direct orders."
+    ],
+    [
+      "弓さやか",
+      "Sayaka Yumi",
+      "Sayaka",
+      "female",
+      "Independent pilot. Reassuring but determined with her father."
+    ],
+    [
+      "兜甲児",
+      "Koji Kabuto",
+      "Koji",
+      "male",
+      "Mazinger Z pilot. Casual, quick to react."
+    ],
+    [
+      "剣鉄也",
+      "Tetsuya Tsurugi",
+      "Tetsuya",
+      "male",
+      "Great Mazinger pilot. Analytical and direct."
+    ],
+    [
+      "ハヤト",
+      "Hayato Kobayashi",
+      "Hayato",
+      "male",
+      "Audhumla captain. Short commands under pressure."
+    ],
+    [
+      "アムロ",
+      "Amuro Ray",
+      "Amuro",
+      "male",
+      "Gundam pilot. Calm and decisive."
+    ],
+    [
+      "カミーユ",
+      "Kamille Bidan",
+      "Kamille",
+      "male",
+      "Pilot. Direct with peers, respectful with Amuro."
+    ],
+    [
+      "ジュドー",
+      "Judau Ashta",
+      "Judau",
+      "male",
+      "Pilot. Informal and confident."
+    ]
+  ],
+  "references": [
+    "https://srw.wiki.cre.jp/wiki/光子力研究所",
+    "https://srw.wiki.cre.jp/wiki/ソーディアン",
+    "https://akurasu.net/wiki/Units_List/Banpresto_Originals",
+    "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Zeta_Gundam_episodes"
+  ],
+  "notes": "Voice guidance inferred from local scenes 0 to 4. English names are working choices for review."
+}

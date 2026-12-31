@@ -1,0 +1,677 @@
+{
+ "DATA05-0b3fe5e0": [
+  0.9006,
+  "lower",
+  "final30/37"
+ ],
+ "DATA05-0b3fe8c0": [
+  0.9014,
+  "lower",
+  "final30c/2"
+ ],
+ "DATA05-0b3fef60": [
+  0.8827,
+  "upper",
+  "final30c/6"
+ ],
+ "DATA05-0b3ffa60": [
+  0.8946,
+  "lower",
+  "final30c/9"
+ ],
+ "DATA05-0b3ffc50": [
+  0.879,
+  "upper",
+  "final30c/12"
+ ],
+ "DATA05-0b4005c0": [
+  0.8961,
+  "upper",
+  "final30c/16"
+ ],
+ "DATA05-0b400c60": [
+  0.8183,
+  "lower",
+  "final30c/19"
+ ],
+ "DATA05-0b400e00": [
+  0.8988,
+  "upper",
+  "final30c/22"
+ ],
+ "DATA05-0b401360": [
+  0.8183,
+  "lower",
+  "final30c/23"
+ ],
+ "DATA05-0b401500": [
+  0.8864,
+  "upper",
+  "final30c/28"
+ ],
+ "DATA05-0b401ba0": [
+  0.8923,
+  "upper",
+  "final30c/32"
+ ],
+ "DATA05-0b4020b0": [
+  0.8931,
+  "lower",
+  "final30c/35"
+ ],
+ "DATA05-0b43fc80": [
+  0.9032,
+  "lower",
+  "final30c/62"
+ ],
+ "DATA05-0b440230": [
+  0.8844,
+  "upper",
+  "final30c/69"
+ ],
+ "DATA05-0b440600": [
+  0.9016,
+  "lower",
+  "final30c/70"
+ ],
+ "DATA05-0b4409d0": [
+  0.9024,
+  "lower",
+  "final30c/78"
+ ],
+ "DATA05-0b440da0": [
+  0.9014,
+  "lower",
+  "final30c/82"
+ ],
+ "DATA05-0b4411c0": [
+  0.8977,
+  "upper",
+  "final30c/86"
+ ],
+ "DATA05-0b4417c0": [
+  0.8167,
+  "lower",
+  "final30c/89"
+ ],
+ "DATA05-0b441870": [
+  0.8971,
+  "lower",
+  "final30c/92"
+ ],
+ "DATA05-0b441b00": [
+  0.9034,
+  "lower",
+  "final30c/96"
+ ],
+ "DATA05-0b441fc0": [
+  0.8971,
+  "lower",
+  "final30c/100"
+ ],
+ "DATA05-0b442390": [
+  0.8756,
+  "upper",
+  "final30c/104"
+ ],
+ "DATA05-0b443160": [
+  0.9003,
+  "lower",
+  "final30c/108"
+ ],
+ "DATA05-0b4438f0": [
+  0.8924,
+  "upper",
+  "final30c/112"
+ ],
+ "DATA05-0b444210": [
+  0.8719,
+  "upper",
+  "final30c/116"
+ ],
+ "DATA05-0b4450d0": [
+  0.9032,
+  "lower",
+  "final30c/120"
+ ],
+ "DATA05-0b4459a0": [
+  0.8801,
+  "upper",
+  "final30c/124"
+ ],
+ "DATA05-0b446450": [
+  0.876,
+  "upper",
+  "final30c/128"
+ ],
+ "DATA05-0b446dc0": [
+  0.8795,
+  "upper",
+  "final30c/132"
+ ],
+ "DATA05-0b448180": [
+  0.8702,
+  "upper",
+  "final30c/136"
+ ],
+ "DATA05-0b448dc0": [
+  0.8963,
+  "lower",
+  "final30c/140"
+ ],
+ "DATA05-0b449690": [
+  0.8935,
+  "upper",
+  "final30c/144"
+ ],
+ "DATA05-0b44a000": [
+  0.8183,
+  "lower",
+  "final30c/147"
+ ],
+ "DATA05-0b44a1a0": [
+  0.9016,
+  "lower",
+  "final30c/150"
+ ],
+ "DATA05-0b44a7a0": [
+  0.8912,
+  "upper",
+  "final30c/154"
+ ],
+ "DATA05-0b44afd0": [
+  0.8697,
+  "upper",
+  "final30c/158"
+ ],
+ "DATA05-0b44be40": [
+  0.8837,
+  "upper",
+  "final30c/162"
+ ],
+ "DATA05-0b44cc60": [
+  0.8992,
+  "lower",
+  "final30c/166"
+ ],
+ "DATA05-0b44d300": [
+  0.8765,
+  "upper",
+  "final30c/170"
+ ],
+ "DATA05-0b44e5d0": [
+  0.8879,
+  "lower",
+  "final30c/174"
+ ],
+ "DATA05-0b44f440": [
+  0.903,
+  "lower",
+  "final30c/178"
+ ],
+ "DATA05-0b44fb30": [
+  0.9014,
+  "lower",
+  "final30c/182"
+ ],
+ "DATA05-0b450450": [
+  0.9022,
+  "upper",
+  "final30c/186"
+ ],
+ "DATA05-0b450820": [
+  0.9006,
+  "lower",
+  "final30c/190"
+ ],
+ "DATA05-0b450bf0": [
+  0.8884,
+  "lower",
+  "final30c/194"
+ ],
+ "DATA05-0b451880": [
+  0.8913,
+  "lower",
+  "final30c/198"
+ ],
+ "DATA05-0b4526a0": [
+  0.8906,
+  "lower",
+  "final30c/202"
+ ],
+ "DATA05-0b453560": [
+  0.8923,
+  "lower",
+  "final30c/206"
+ ],
+ "DATA05-0b454330": [
+  0.8926,
+  "lower",
+  "final30c/210"
+ ],
+ "DATA05-0b455150": [
+  0.8945,
+  "lower",
+  "final30c/214"
+ ],
+ "DATA05-0b455e80": [
+  0.8934,
+  "lower",
+  "final30c/218"
+ ],
+ "DATA05-0b456ca0": [
+  0.8988,
+  "upper",
+  "final30c/222"
+ ],
+ "DATA05-0b457570": [
+  0.8623,
+  "upper",
+  "final30c/226"
+ ],
+ "DATA05-0b4581b0": [
+  0.8736,
+  "upper",
+  "final30c/230"
+ ],
+ "DATA05-0b458e90": [
+  0.9015,
+  "lower",
+  "final30c/234"
+ ],
+ "DATA05-0b459a30": [
+  0.8737,
+  "upper",
+  "final30c/238"
+ ],
+ "DATA05-0b45a800": [
+  0.8688,
+  "upper",
+  "final30c/242"
+ ],
+ "DATA05-0b45b7b0": [
+  0.8738,
+  "upper",
+  "final30c/246"
+ ],
+ "DATA05-0b45c350": [
+  0.902,
+  "lower",
+  "final30c/250"
+ ],
+ "DATA05-0b45c9f0": [
+  0.8739,
+  "upper",
+  "final30c/254"
+ ],
+ "DATA05-0b45df40": [
+  0.8812,
+  "upper",
+  "final30c/258"
+ ],
+ "DATA05-0b45ed10": [
+  0.9046,
+  "lower",
+  "final30c/262"
+ ],
+ "DATA05-0b45f4f0": [
+  0.8679,
+  "upper",
+  "final30c/266"
+ ],
+ "DATA05-0b4605e0": [
+  0.8848,
+  "upper",
+  "final30c/270"
+ ],
+ "DATA05-0b461310": [
+  0.8183,
+  "lower",
+  "final30c/273"
+ ],
+ "DATA05-0b4614b0": [
+  0.864,
+  "upper",
+  "final30c/276"
+ ],
+ "DATA05-0b462870": [
+  0.8961,
+  "upper",
+  "final30c/280"
+ ],
+ "DATA05-0b462e70": [
+  0.9057,
+  "lower",
+  "final30c/284"
+ ],
+ "DATA05-0b4636a0": [
+  0.8747,
+  "upper",
+  "final30c/288"
+ ],
+ "DATA05-0b464650": [
+  0.8896,
+  "upper",
+  "final30c/292"
+ ],
+ "DATA05-0b464ed0": [
+  0.9003,
+  "lower",
+  "final30c/296"
+ ],
+ "DATA05-0b465660": [
+  0.8682,
+  "upper",
+  "final30c/300"
+ ],
+ "DATA05-0b4668e0": [
+  0.8838,
+  "upper",
+  "final30c/307"
+ ],
+ "DATA05-0b467020": [
+  0.9009,
+  "lower",
+  "final30c/308"
+ ],
+ "DATA05-0b467670": [
+  0.8742,
+  "upper",
+  "final30c/312"
+ ],
+ "DATA05-0b468530": [
+  0.8828,
+  "upper",
+  "final30c/316"
+ ],
+ "DATA05-0b468ef0": [
+  0.8914,
+  "lower",
+  "final30c/320"
+ ],
+ "DATA05-0b469950": [
+  0.8921,
+  "upper",
+  "final30c/324"
+ ],
+ "DATA05-0b46a090": [
+  0.8769,
+  "upper",
+  "final30c/328"
+ ],
+ "DATA05-0b46a9b0": [
+  0.9002,
+  "lower",
+  "final30c/332"
+ ],
+ "DATA05-0b46ad80": [
+  0.8884,
+  "upper",
+  "final30c/336"
+ ],
+ "DATA05-0b46b4c0": [
+  0.8748,
+  "upper",
+  "final30c/340"
+ ],
+ "DATA05-0b46c600": [
+  0.8792,
+  "upper",
+  "final30c/344"
+ ],
+ "DATA05-0b46d150": [
+  0.8834,
+  "upper",
+  "final30c/348"
+ ],
+ "DATA05-0b46dac0": [
+  0.8912,
+  "upper",
+  "final30c/352"
+ ],
+ "DATA05-0b46e390": [
+  0.8784,
+  "upper",
+  "final30c/356"
+ ],
+ "DATA05-0b46ee90": [
+  0.8968,
+  "lower",
+  "final30c/360"
+ ],
+ "DATA05-0b46f8a0": [
+  0.8991,
+  "lower",
+  "final30c/364"
+ ],
+ "DATA05-0b470120": [
+  0.8948,
+  "lower",
+  "final30c/368"
+ ],
+ "DATA05-0b470cc0": [
+  0.7981,
+  "upper",
+  "final30c/371"
+ ],
+ "DATA05-0b470e60": [
+  0.8968,
+  "upper",
+  "final30c/374"
+ ],
+ "DATA05-0b471320": [
+  0.9035,
+  "lower",
+  "final30c/378"
+ ],
+ "DATA05-0b4714c0": [
+  0.8874,
+  "upper",
+  "final30c/382"
+ ],
+ "DATA05-0b471b10": [
+  0.8708,
+  "upper",
+  "final30c/386"
+ ],
+ "DATA05-0b4728e0": [
+  0.8183,
+  "lower",
+  "final30c/389"
+ ],
+ "DATA05-0b472a80": [
+  0.8952,
+  "upper",
+  "final30c/392"
+ ],
+ "DATA05-0b472ef0": [
+  0.8858,
+  "upper",
+  "final30c/396"
+ ],
+ "DATA05-0b4738b0": [
+  0.8927,
+  "lower",
+  "final30c/400"
+ ],
+ "DATA05-0b473b40": [
+  0.9061,
+  "lower",
+  "final30c/404"
+ ],
+ "DATA05-0b474000": [
+  0.9013,
+  "lower",
+  "final30c/408"
+ ],
+ "DATA05-0b474830": [
+  0.8862,
+  "lower",
+  "final30c/412"
+ ],
+ "DATA05-0b475650": [
+  0.9004,
+  "lower",
+  "final30c/416"
+ ],
+ "DATA05-0b475e30": [
+  0.9064,
+  "lower",
+  "final30c/420"
+ ],
+ "DATA05-0b476480": [
+  0.895,
+  "upper",
+  "final30c/424"
+ ],
+ "DATA05-0b476b70": [
+  0.8984,
+  "lower",
+  "final30c/428"
+ ],
+ "DATA05-0b477030": [
+  0.8878,
+  "upper",
+  "final30c/432"
+ ],
+ "DATA05-0b4778b0": [
+  0.8926,
+  "upper",
+  "final30c/436"
+ ],
+ "DATA05-0b478040": [
+  0.9065,
+  "lower",
+  "final30c/440"
+ ],
+ "DATA05-0b4783c0": [
+  0.8918,
+  "upper",
+  "final30c/444"
+ ],
+ "DATA05-0b478c40": [
+  0.8902,
+  "upper",
+  "final30c/448"
+ ],
+ "DATA05-0b479420": [
+  0.8984,
+  "upper",
+  "final30c/452"
+ ],
+ "DATA05-0b479610": [
+  0.9078,
+  "lower",
+  "final30c/456"
+ ],
+ "DATA05-0b4798a0": [
+  0.8917,
+  "upper",
+  "final30c/460"
+ ],
+ "DATA05-0b479e50": [
+  0.8183,
+  "lower",
+  "final30c/463"
+ ],
+ "DATA05-0b479ff0": [
+  0.8872,
+  "upper",
+  "final30c/466"
+ ],
+ "DATA05-0b47a6e0": [
+  0.89,
+  "upper",
+  "final30c/470"
+ ],
+ "DATA05-0b4b80e0": [
+  0.9012,
+  "lower",
+  "final30c/515"
+ ],
+ "DATA05-0b4b8410": [
+  0.8872,
+  "upper",
+  "final30c/519"
+ ],
+ "DATA05-0b4b85b0": [
+  0.8869,
+  "lower",
+  "final30c/529"
+ ],
+ "DATA05-0b4b91f0": [
+  0.8885,
+  "lower",
+  "final30c/539"
+ ],
+ "DATA05-0b4b9cf0": [
+  0.8867,
+  "upper",
+  "final30c/542"
+ ],
+ "DATA05-0b4ba700": [
+  0.9046,
+  "lower",
+  "final30c/547"
+ ],
+ "DATA05-0b4baee0": [
+  0.9096,
+  "lower",
+  "final30c/552"
+ ],
+ "DATA05-0b4bb760": [
+  0.8887,
+  "lower",
+  "final30c/567"
+ ],
+ "DATA05-0b4bcb20": [
+  0.8919,
+  "upper",
+  "final30c/571"
+ ],
+ "DATA05-0b4bd170": [
+  0.8904,
+  "lower",
+  "final30c/578"
+ ],
+ "DATA05-0b4be1c0": [
+  0.9056,
+  "lower",
+  "final30c/588"
+ ],
+ "DATA05-0b4be9a0": [
+  0.8879,
+  "upper",
+  "final30c/594"
+ ],
+ "DATA05-0b4bf3b0": [
+  0.8995,
+  "lower",
+  "final30c/600"
+ ],
+ "DATA05-0b4bfb90": [
+  0.8829,
+  "upper",
+  "final30c/608"
+ ],
+ "DATA05-0b4c05a0": [
+  0.898,
+  "lower",
+  "final30c/617"
+ ],
+ "DATA05-0b4c0e70": [
+  0.8963,
+  "lower",
+  "final30c/623"
+ ],
+ "DATA05-0b4c1c90": [
+  0.8913,
+  "lower",
+  "final30c/632"
+ ],
+ "DATA05-0b4c2ab0": [
+  0.8975,
+  "lower",
+  "final30c/636"
+ ]
+}

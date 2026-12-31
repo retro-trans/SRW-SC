@@ -1,0 +1,4974 @@
+[
+ {
+  "scene": 0,
+  "group": "radio",
+  "speakers": [
+   "Soldier",
+   "Comms",
+   "Pilot"
+  ]
+ },
+ {
+  "scene": 1,
+  "group": "lab",
+  "speakers": [
+   "Prof. Yumi",
+   "Sayaka",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 2,
+  "group": "audhumla",
+  "speakers": [
+   "Hayato",
+   "Comms",
+   "Crew",
+   "Prof. Yumi",
+   "Amuro"
+  ]
+ },
+ {
+  "scene": 3,
+  "group": "descent",
+  "speakers": [
+   "Amuro",
+   "Hayato",
+   "Crew",
+   "Comms"
+  ]
+ },
+ {
+  "scene": 4,
+  "group": "launch",
+  "speakers": [
+   "Hayato",
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 5,
+  "group": "sc005",
+  "speakers": [
+   "Dino Guard",
+   "Gore",
+   "Galeli"
+  ]
+ },
+ {
+  "scene": 6,
+  "group": "sc006",
+  "speakers": [
+   "Shiro",
+   "Dr. Saotome",
+   "Fed. Soldier"
+  ]
+ },
+ {
+  "scene": 7,
+  "group": "sc007",
+  "speakers": [
+   "Heero"
+  ]
+ },
+ {
+  "scene": 8,
+  "group": "sc008",
+  "speakers": [
+   "Dr. Saotome",
+   "Shiro",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 9,
+  "group": "sc009",
+  "speakers": [
+   "Shiro",
+   "Heero",
+   "Ryoma",
+   "Hayato",
+   "Musashi"
+  ]
+ },
+ {
+  "scene": 10,
+  "group": "sc010",
+  "speakers": [
+   "Dr. Yotsuya",
+   "Hyoma",
+   "Juzo",
+   "Chizuru",
+   "Shinobu",
+   "Masato",
+   "Sara",
+   "Ryo",
+   "Kosuke",
+   "Daisaku",
+   "Dr. Hazuki"
+  ]
+ },
+ {
+  "scene": 11,
+  "group": "sc011",
+  "speakers": [
+   "Masato",
+   "Kosuke",
+   "Juzo",
+   "Chizuru",
+   "Ryo"
+  ]
+ },
+ {
+  "scene": 12,
+  "group": "sc012",
+  "speakers": [
+   "Dr. Yotsuya",
+   "Dr. Hazuki",
+   "Hyoma",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 13,
+  "group": "sc013",
+  "speakers": [
+   "Higashiyama",
+   "Akira",
+   "Mari",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 14,
+  "group": "sc014",
+  "speakers": [
+   "Mari",
+   "Misato",
+   "Akira",
+   "Ritsuko",
+   "Higashiyama",
+   "Asuka",
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 15,
+  "group": "sc015",
+  "speakers": [
+   "Sharkin",
+   "Berostan"
+  ]
+ },
+ {
+  "scene": 16,
+  "group": "sc016",
+  "speakers": [
+   "Ritsuko",
+   "Higashiyama",
+   "Misato",
+   "Makoto",
+   "Akira",
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 17,
+  "group": "sc017",
+  "speakers": [
+   "Misato",
+   "Shinobu",
+   "Masato",
+   "Juzo",
+   "Sara",
+   "Asuka",
+   "Hayato",
+   "Ryoma",
+   "Ryo",
+   "Hayato",
+   "Hyoma",
+   "Koji",
+   "Tetsuya",
+   "Amuro",
+   "Shiro",
+   "Judau",
+   "Akira",
+   "Kamille",
+   "Shinji",
+   "Rei",
+   "Musashi",
+   "Kosuke",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 18,
+  "group": "sc018",
+  "speakers": [
+   "Haman",
+   "Neo Zeon",
+   "Char"
+  ]
+ },
+ {
+  "scene": 19,
+  "group": "sc019",
+  "speakers": [
+   "Char",
+   "Zeon Soldier",
+   "Aina",
+   "Ginias"
+  ]
+ },
+ {
+  "scene": 20,
+  "group": "sc020",
+  "speakers": [
+   "Char",
+   "Aina"
+  ]
+ },
+ {
+  "scene": 21,
+  "group": "sc021",
+  "speakers": [
+   "Hayato",
+   "Shinobu",
+   "Musashi",
+   "Hayato",
+   "Shiro",
+   "Misato",
+   "Ryo",
+   "Amuro",
+   "Ryoma"
+  ]
+ },
+ {
+  "scene": 22,
+  "group": "sc022",
+  "speakers": [
+   "Koji",
+   "Musashi",
+   "Chizuru",
+   "Asuka",
+   "Sara",
+   "Kosuke",
+   "Prof. Yumi",
+   "Dr. Saotome",
+   "Dr. Hazuki",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 23,
+  "group": "sc023",
+  "speakers": [
+   "Treize",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 24,
+  "group": "sc024",
+  "speakers": [
+   "OZ Soldier",
+   "Iron Mask",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 25,
+  "group": "sc025",
+  "speakers": [
+   "Misato",
+   "Hayato",
+   "Heero",
+   "Hyoma",
+   "Kamille",
+   "Ryo",
+   "Juzo",
+   "Sara",
+   "Shinobu",
+   "Rei",
+   "Masato",
+   "Asuka",
+   "Shinji",
+   "Amuro",
+   "Crew",
+   "Zechs",
+   "Akira",
+   "Ryoma",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 26,
+  "group": "sc026",
+  "speakers": [
+   "Gore",
+   "Galeli"
+  ]
+ },
+ {
+  "scene": 27,
+  "group": "sc027",
+  "speakers": [
+   "Crew",
+   "Juzo",
+   "Ryoma",
+   "Misato",
+   "Hayato",
+   "Amuro",
+   "Kamille",
+   "Shiro",
+   "Judau",
+   "Asuka",
+   "Koji",
+   "Hyoma",
+   "Musashi",
+   "Hayato",
+   "Shinji",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 28,
+  "group": "sc028",
+  "speakers": [
+   "Misato",
+   "Ritsuko",
+   "Hayato",
+   "Crew",
+   "Chizuru",
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 29,
+  "group": "sc029",
+  "speakers": [
+   "Misato",
+   "Shinji",
+   "Hayato",
+   "Asuka",
+   "Crew",
+   "Shiro",
+   "Ryoma",
+   "Tetsuya",
+   "Heero",
+   "Koji",
+   "Chizuru",
+   "Rei",
+   "Shinobu",
+   "Hyoma"
+  ]
+ },
+ {
+  "scene": 30,
+  "group": "sc030",
+  "speakers": [
+   "Ritsuko",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 31,
+  "group": "sc031",
+  "speakers": [
+   "Shinji",
+   "Misato",
+   "Asuka",
+   "Rei",
+   "Koji",
+   "Ryoma",
+   "Amuro",
+   "Akira",
+   "Shinobu",
+   "Judau",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 32,
+  "group": "sc032",
+  "speakers": [
+   "Sharkin",
+   "Berostan"
+  ]
+ },
+ {
+  "scene": 33,
+  "group": "sc033",
+  "speakers": [
+   "Zechs",
+   "Berostan",
+   "Sharkin",
+   "OZ Soldier"
+  ]
+ },
+ {
+  "scene": 34,
+  "group": "sc034",
+  "speakers": [
+   "Amuro",
+   "Misato",
+   "Kosuke",
+   "Hayato",
+   "Asuka",
+   "Sara",
+   "Akira",
+   "Crew",
+   "Higashiyama",
+   "Crew",
+   "Kamille",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 35,
+  "group": "sc035",
+  "speakers": [
+   "Char",
+   "Aina"
+  ]
+ },
+ {
+  "scene": 36,
+  "group": "sc036",
+  "speakers": [
+   "Neo Zeon",
+   "Haman"
+  ]
+ },
+ {
+  "scene": 37,
+  "group": "sc037",
+  "speakers": [
+   "Ginias",
+   "Aina"
+  ]
+ },
+ {
+  "scene": 38,
+  "group": "sc038",
+  "speakers": [
+   "Crew",
+   "Hayato",
+   "Shiro",
+   "Judau",
+   "Chizuru",
+   "Sara",
+   "Kamille",
+   "Masato",
+   "Shinji",
+   "Misato",
+   "Ginias",
+   "Aina",
+   "Koji",
+   "Musashi",
+   "Ryoma",
+   "Hayato",
+   "Amuro",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 39,
+  "group": "sc039",
+  "speakers": [
+   "Quattro",
+   "Amuro",
+   "Ryoma",
+   "Hayato",
+   "Musashi",
+   "Benkei",
+   "Hyoma"
+  ]
+ },
+ {
+  "scene": 40,
+  "group": "sc040",
+  "speakers": [
+   "Janera",
+   "Shapiro",
+   "Dangel"
+  ]
+ },
+ {
+  "scene": 41,
+  "group": "sc041",
+  "speakers": [
+   "Dr. Hazuki",
+   "Dr. Yotsuya",
+   "Hyoma",
+   "Juzo",
+   "Daisaku",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 42,
+  "group": "sc042",
+  "speakers": [
+   "Dangel"
+  ]
+ },
+ {
+  "scene": 43,
+  "group": "sc043",
+  "speakers": [
+   "Makoto",
+   "Misato",
+   "Ritsuko",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 44,
+  "group": "sc044",
+  "speakers": [
+   "Asuka",
+   "Misato",
+   "Ryoma",
+   "Tetsuya",
+   "Shinji",
+   "Amuro",
+   "Koji",
+   "Shinobu",
+   "Chizuru",
+   "Heero",
+   "Rei",
+   "Masato",
+   "Hyoma"
+  ]
+ },
+ {
+  "scene": 45,
+  "group": "sc045",
+  "speakers": [
+   "Shinji",
+   "Asuka",
+   "Rei",
+   "Crew",
+   "Koji",
+   "Misato",
+   "Quattro",
+   "Amuro",
+   "Shinobu",
+   "Hayato",
+   "Kamille",
+   "Kosuke",
+   "Juzo",
+   "Hyoma"
+  ]
+ },
+ {
+  "scene": 46,
+  "group": "sc046",
+  "speakers": [
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 47,
+  "group": "sc047",
+  "speakers": [
+   "Haman",
+   "Neo Zeon"
+  ]
+ },
+ {
+  "scene": 48,
+  "group": "sc048",
+  "speakers": [
+   "Judau",
+   "Shiro",
+   "Benkei",
+   "Asuka",
+   "Shinji",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 49,
+  "group": "sc049",
+  "speakers": [
+   "Fuyutsuki",
+   "Ritsuko",
+   "Gendo",
+   "Dr. Saotome",
+   "Prof. Yumi",
+   "Dr. Yotsuya",
+   "Higashiyama"
+  ]
+ },
+ {
+  "scene": 50,
+  "group": "sc050",
+  "speakers": [
+   "Amuro",
+   "Judau",
+   "Hayato",
+   "Quattro",
+   "Kamille",
+   "Tetsuya",
+   "Ryo",
+   "Aina",
+   "Shinobu",
+   "Misato",
+   "Hayato",
+   "Ryoma",
+   "Benkei",
+   "Masato",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 51,
+  "group": "sc051",
+  "speakers": [
+   "Crew",
+   "Misato",
+   "Hayato",
+   "Kamille",
+   "Hyoma",
+   "Haman",
+   "Tetsuya",
+   "Koji",
+   "Judau",
+   "Asuka",
+   "Quattro"
+  ]
+ },
+ {
+  "scene": 52,
+  "group": "sc052",
+  "speakers": [
+   "Iron Mask",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 53,
+  "group": "sc053",
+  "speakers": [
+   "Dark General",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 54,
+  "group": "sc054",
+  "speakers": [
+   "Bask",
+   "Scirocco"
+  ]
+ },
+ {
+  "scene": 55,
+  "group": "sc055",
+  "speakers": [
+   "Baron Ashura",
+   "Dark General"
+  ]
+ },
+ {
+  "scene": 56,
+  "group": "sc056",
+  "speakers": [
+   "Misato",
+   "Crew",
+   "Ritsuko",
+   "Hayato",
+   "Koji",
+   "Tetsuya",
+   "Hyoma",
+   "Ryoma",
+   "Kosuke",
+   "Akira",
+   "Crew"
+  ]
+ },
+ {
+  "scene": 57,
+  "group": "sc057",
+  "speakers": [
+   "Janera",
+   "Shapiro"
+  ]
+ },
+ {
+  "scene": 58,
+  "group": "sc058",
+  "speakers": [
+   "Crew",
+   "Misato",
+   "Hayato",
+   "Hyoma",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 59,
+  "group": "sc059",
+  "speakers": [
+   "Hayato",
+   "Misato",
+   "Amuro",
+   "Shapiro",
+   "Sara",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 60,
+  "group": "sc060",
+  "speakers": [
+   "Scirocco",
+   "Bask",
+   "Titan"
+  ]
+ },
+ {
+  "scene": 61,
+  "group": "sc061",
+  "speakers": [
+   "Judau",
+   "Amuro",
+   "Koji",
+   "Tetsuya",
+   "Hayato",
+   "Crew",
+   "Misato",
+   "Ritsuko",
+   "Quattro",
+   "Ryo",
+   "Kamille"
+  ]
+ },
+ {
+  "scene": 62,
+  "group": "sc062",
+  "speakers": [
+   "Misato",
+   "Shinobu",
+   "Masato",
+   "Sara",
+   "Tetsuya",
+   "Koji",
+   "Kamille",
+   "Amuro",
+   "Judau",
+   "Shiro",
+   "Aina",
+   "Heero",
+   "Hyoma",
+   "Zechs",
+   "Quattro",
+   "Akira",
+   "Juzo",
+   "Daisaku"
+  ]
+ },
+ {
+  "scene": 63,
+  "group": "sc063",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Asuka",
+   "Sara",
+   "Shinobu",
+   "Ryoma"
+  ]
+ },
+ {
+  "scene": 64,
+  "group": "sc064",
+  "speakers": [
+   "Asuka",
+   "Tetsuya",
+   "Misato",
+   "Hyoma",
+   "Ryoma"
+  ]
+ },
+ {
+  "scene": 65,
+  "group": "sc065",
+  "speakers": [
+   "Galeli",
+   "Gore",
+   "Asuka",
+   "Hyoma",
+   "Kamille",
+   "Koji",
+   "Misato",
+   "Hayato",
+   "Crew"
+  ]
+ },
+ {
+  "scene": 66,
+  "group": "sc066",
+  "speakers": [
+   "Asuka",
+   "Hyoma",
+   "Kamille",
+   "Koji",
+   "Misato",
+   "Hayato",
+   "Crew"
+  ]
+ },
+ {
+  "scene": 67,
+  "group": "sc067",
+  "speakers": [
+   "Ryoma",
+   "Hayato",
+   "Gore",
+   "Koji",
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 68,
+  "group": "sc068",
+  "speakers": [
+   "Misato",
+   "Crew",
+   "Amuro",
+   "Quattro",
+   "Heero",
+   "Akira",
+   "Ryo",
+   "Shinobu",
+   "Hyoma",
+   "Koji",
+   "Zechs",
+   "Hayato",
+   "Ritsuko"
+  ]
+ },
+ {
+  "scene": 69,
+  "group": "sc069",
+  "speakers": [
+   "Kamille",
+   "Judau",
+   "Sara",
+   "Kosuke",
+   "Ryo",
+   "Amuro",
+   "Koji",
+   "Akira",
+   "Shinji",
+   "Ryoma",
+   "Asuka",
+   "Quattro",
+   "Shinobu",
+   "Hyoma",
+   "Scirocco",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 70,
+  "group": "sc070",
+  "speakers": [
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 71,
+  "group": "sc071",
+  "speakers": [
+   "Sara",
+   "Shinobu",
+   "Hyoma",
+   "Quattro",
+   "Ryoma",
+   "Hayato",
+   "Shinji",
+   "Asuka",
+   "Rei",
+   "Misato",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Juzo",
+   "Zechs",
+   "Scirocco"
+  ]
+ },
+ {
+  "scene": 72,
+  "group": "sc072",
+  "speakers": [
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 73,
+  "group": "sc073",
+  "speakers": [
+   "Hayato",
+   "Crew"
+  ]
+ },
+ {
+  "scene": 74,
+  "group": "sc074",
+  "speakers": [
+   "Dr. Saotome",
+   "Dr. Yotsuya"
+  ]
+ },
+ {
+  "scene": 75,
+  "group": "sc075",
+  "speakers": [
+   "Dir.",
+   "Mari"
+  ]
+ },
+ {
+  "scene": 76,
+  "group": "sc076",
+  "speakers": [
+   "Treize"
+  ]
+ },
+ {
+  "scene": 77,
+  "group": "sc077",
+  "speakers": [
+   "Amuro",
+   "Shiro",
+   "Chizuru",
+   "Hyoma",
+   "Juzo",
+   "Tetsuya",
+   "Ryoma",
+   "Judau",
+   "Akira",
+   "Misato",
+   "Ritsuko",
+   "Voice",
+   "Quattro",
+   "Shinobu",
+   "Heero",
+   "Koji",
+   "Kamille"
+  ]
+ },
+ {
+  "scene": 78,
+  "group": "m01_78",
+  "speakers": [
+   "Tetsuya",
+   "Koji",
+   "Prof. Yumi"
+  ]
+ },
+ {
+  "scene": 79,
+  "group": "m01_79",
+  "speakers": [
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 80,
+  "group": "m01_80",
+  "speakers": [
+   "Prof. Yumi",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 81,
+  "group": "m01_81",
+  "speakers": [
+   "Prof. Yumi",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 82,
+  "group": "m01_82",
+  "speakers": [
+   "Tetsuya",
+   "Koji"
+  ]
+ },
+ {
+  "scene": 83,
+  "group": "m01_83",
+  "speakers": [
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 84,
+  "group": "m01_84",
+  "speakers": [
+   "Prof. Yumi",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 85,
+  "group": "sc085",
+  "speakers": [
+   "Hayato",
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 86,
+  "group": "sc086",
+  "speakers": [
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 87,
+  "group": "sc087",
+  "speakers": [
+   "Judau",
+   "Kamille",
+   "Amuro"
+  ]
+ },
+ {
+  "scene": 88,
+  "group": "sc088",
+  "speakers": [
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 89,
+  "group": "sc089",
+  "speakers": [
+   "Hayato",
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 90,
+  "group": "sc090",
+  "speakers": [
+   "Titan",
+   "OZ Soldier",
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 91,
+  "group": "sc091",
+  "speakers": [
+   "Hayato",
+   "Amuro",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 92,
+  "group": "sc092",
+  "speakers": [
+   "Ryoma",
+   "Hayato",
+   "Musashi",
+   "Shiro",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 93,
+  "group": "sc093",
+  "speakers": [
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 94,
+  "group": "sc094",
+  "speakers": [
+   "Shiro",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 95,
+  "group": "sc095",
+  "speakers": [
+   "Shiro",
+   "Ryoma",
+   "Hayato"
+  ]
+ },
+ {
+  "scene": 96,
+  "group": "sc096",
+  "speakers": [
+   "Ryoma",
+   "Hayato",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 97,
+  "group": "sc097",
+  "speakers": [
+   "Ryoma",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 98,
+  "group": "sc098",
+  "speakers": [
+   "Ryoma",
+   "Heero",
+   "Shiro",
+   "Dr. Saotome"
+  ]
+ },
+ {
+  "scene": 99,
+  "group": "sc099",
+  "speakers": [
+   "Ryoma",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 100,
+  "group": "sc100",
+  "speakers": [
+   "Shinobu",
+   "Hyoma"
+  ]
+ },
+ {
+  "scene": 101,
+  "group": "sc101",
+  "speakers": [
+   "Hyoma",
+   "Kosuke",
+   "Juzo",
+   "Ryo"
+  ]
+ },
+ {
+  "scene": 102,
+  "group": "sc102",
+  "speakers": [
+   "Shinobu",
+   "Sara",
+   "Hyoma"
+  ]
+ },
+ {
+  "scene": 103,
+  "group": "sc103",
+  "speakers": [
+   "Dr. Yotsuya",
+   "Hyoma",
+   "Battle Team",
+   "Dr. Hazuki",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 104,
+  "group": "sc104",
+  "speakers": [
+   "Hyoma",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 105,
+  "group": "sc105",
+  "speakers": [
+   "Akira"
+  ]
+ },
+ {
+  "scene": 106,
+  "group": "sc106",
+  "speakers": [
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 107,
+  "group": "sc107",
+  "speakers": [
+   "Rei"
+  ]
+ },
+ {
+  "scene": 108,
+  "group": "sc108",
+  "speakers": [
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 109,
+  "group": "sc109",
+  "speakers": [
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 110,
+  "group": "sc110",
+  "speakers": [
+   "Akira",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 111,
+  "group": "sc111",
+  "speakers": [
+   "Sharkin",
+   "Akira",
+   "Shinji",
+   "Misato",
+   "Rei",
+   "Asuka",
+   "Higashiyama"
+  ]
+ },
+ {
+  "scene": 112,
+  "group": "sc112",
+  "speakers": [
+   "Misato",
+   "Asuka",
+   "Shinji",
+   "Rei",
+   "Akira"
+  ]
+ },
+ {
+  "scene": 113,
+  "group": "sc113",
+  "speakers": [
+   "Baron Ashura",
+   "Iron Mask"
+  ]
+ },
+ {
+  "scene": 114,
+  "group": "sc114",
+  "speakers": [
+   "Baron Ashura",
+   "Koji"
+  ]
+ },
+ {
+  "scene": 115,
+  "group": "sc115",
+  "speakers": [
+   "Baron Ashura",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 116,
+  "group": "sc116",
+  "speakers": [
+   "Iron Mask",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 117,
+  "group": "sc117",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Hayato",
+   "Juzo",
+   "Akira",
+   "Masato",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 118,
+  "group": "sc118",
+  "speakers": [
+   "Baron Ashura",
+   "Iron Mask",
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 119,
+  "group": "sc119",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 120,
+  "group": "sc120",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 121,
+  "group": "sc121",
+  "speakers": [
+   "Amuro",
+   "Char",
+   "Kamille",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 122,
+  "group": "sc122",
+  "speakers": [
+   "Amuro",
+   "Char",
+   "Kamille",
+   "Koji",
+   "Tetsuya",
+   "Hayato",
+   "Kosuke",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 123,
+  "group": "sc123",
+  "speakers": [
+   "Char",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 124,
+  "group": "sc124",
+  "speakers": [
+   "Shiro",
+   "Aina",
+   "Char",
+   "Koji",
+   "Tetsuya",
+   "Hayato",
+   "Juzo",
+   "Akira",
+   "Sara",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 125,
+  "group": "sc125",
+  "speakers": [
+   "Char",
+   "Aina",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 126,
+  "group": "sc126",
+  "speakers": [
+   "Char",
+   "Amuro",
+   "Kamille"
+  ]
+ },
+ {
+  "scene": 127,
+  "group": "sc127",
+  "speakers": [
+   "Aina"
+  ]
+ },
+ {
+  "scene": 128,
+  "group": "sc128",
+  "speakers": [
+   "Char",
+   "Aina",
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 129,
+  "group": "sc129",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 130,
+  "group": "sc130",
+  "speakers": [
+   "Koji",
+   "Baron Ashura",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 131,
+  "group": "sc131",
+  "speakers": [
+   "Misato",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 132,
+  "group": "sc132",
+  "speakers": [
+   "Baron Ashura",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato",
+   "Comms",
+   "Sara",
+   "Masato",
+   "Shapiro",
+   "Hayato",
+   "Chizuru"
+  ]
+ },
+ {
+  "scene": 133,
+  "group": "sc133",
+  "speakers": [
+   "Dangel",
+   "Shapiro"
+  ]
+ },
+ {
+  "scene": 134,
+  "group": "sc134",
+  "speakers": [
+   "Dangel",
+   "Shapiro",
+   "Sara",
+   "Ryo"
+  ]
+ },
+ {
+  "scene": 135,
+  "group": "sc135",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 136,
+  "group": "sc136",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 137,
+  "group": "sc137",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 138,
+  "group": "sc138",
+  "speakers": [
+   "Zechs",
+   "OZ Soldier"
+  ]
+ },
+ {
+  "scene": 139,
+  "group": "sc139",
+  "speakers": [
+   "Heero",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 140,
+  "group": "sc140",
+  "speakers": [
+   "Zechs",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 141,
+  "group": "sc141",
+  "speakers": [
+   "Misato",
+   "Crew",
+   "Baron Ashura",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Hayato",
+   "Kosuke",
+   "Juzo",
+   "Masato",
+   "Ryo"
+  ]
+ },
+ {
+  "scene": 142,
+  "group": "sc142",
+  "speakers": [
+   "Baron Ashura",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 143,
+  "group": "sc143",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 144,
+  "group": "sc144",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Hayato",
+   "Galeli"
+  ]
+ },
+ {
+  "scene": 145,
+  "group": "sc145",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato",
+   "Galeli",
+   "Dino Guard"
+  ]
+ },
+ {
+  "scene": 146,
+  "group": "sc146",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 147,
+  "group": "sc147",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 148,
+  "group": "sc148",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato",
+   "Hayato",
+   "Crew",
+   "Galeli",
+   "Dino Guard"
+  ]
+ },
+ {
+  "scene": 149,
+  "group": "sc149",
+  "speakers": [
+   "Galeli",
+   "Dino Guard"
+  ]
+ },
+ {
+  "scene": 150,
+  "group": "sc150",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 151,
+  "group": "sc151",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 152,
+  "group": "sc152",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hayato",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 153,
+  "group": "sc153",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 154,
+  "group": "sc154",
+  "speakers": [
+   "Misato",
+   "Rei",
+   "Shinji",
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 155,
+  "group": "sc155",
+  "speakers": [
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Misato",
+   "Hayato"
+  ]
+ },
+ {
+  "scene": 156,
+  "group": "sc156",
+  "speakers": [
+   "Misato",
+   "Crew",
+   "Hayato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 157,
+  "group": "sc157",
+  "speakers": [
+   "Shinji",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 158,
+  "group": "sc158",
+  "speakers": [
+   "Asuka",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 159,
+  "group": "sc159",
+  "speakers": [
+   "Rei",
+   "Shinji",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 160,
+  "group": "sc160",
+  "speakers": [
+   "Shinji",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 161,
+  "group": "sc161",
+  "speakers": [
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 162,
+  "group": "sc162",
+  "speakers": [
+   "Rei",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 163,
+  "group": "sc163",
+  "speakers": [
+   "Misato",
+   "Asuka",
+   "Rei",
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 164,
+  "group": "sc164",
+  "speakers": [
+   "Zechs",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 165,
+  "group": "sc165",
+  "speakers": [
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 166,
+  "group": "sc166",
+  "speakers": [
+   "Zechs",
+   "Sharkin",
+   "Misato",
+   "Akira",
+   "Berostan"
+  ]
+ },
+ {
+  "scene": 167,
+  "group": "sc167",
+  "speakers": [
+   "Akira",
+   "Sharkin",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 168,
+  "group": "sc168",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 169,
+  "group": "sc169",
+  "speakers": [
+   "Sharkin",
+   "Akira"
+  ]
+ },
+ {
+  "scene": 170,
+  "group": "sc170",
+  "speakers": [
+   "Sharkin"
+  ]
+ },
+ {
+  "scene": 171,
+  "group": "sc171",
+  "speakers": [
+   "Akira",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 172,
+  "group": "sc172",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hayato",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 173,
+  "group": "sc173",
+  "speakers": [
+   "Shiro",
+   "Aina",
+   "Ginias"
+  ]
+ },
+ {
+  "scene": 174,
+  "group": "sc174",
+  "speakers": [
+   "Aina",
+   "Ginias",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Hayato"
+  ]
+ },
+ {
+  "scene": 175,
+  "group": "sc175",
+  "speakers": [
+   "Ginias",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Musashi",
+   "Hyoma",
+   "Chizuru",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 176,
+  "group": "sc176",
+  "speakers": [
+   "Ryoma",
+   "Musashi"
+  ]
+ },
+ {
+  "scene": 177,
+  "group": "sc177",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 178,
+  "group": "sc178",
+  "speakers": [
+   "Dangel",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 179,
+  "group": "sc179",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Dangel"
+  ]
+ },
+ {
+  "scene": 180,
+  "group": "sc180",
+  "speakers": [
+   "Dangel",
+   "Hyoma",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 181,
+  "group": "sc181",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Ryo",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 182,
+  "group": "sc182",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 183,
+  "group": "sc183",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 184,
+  "group": "sc184",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Battle Team",
+   "Akira",
+   "Shinobu",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 185,
+  "group": "sc185",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hayato",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 186,
+  "group": "sc186",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 187,
+  "group": "sc187",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 188,
+  "group": "sc188",
+  "speakers": [
+   "Crew",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 189,
+  "group": "sc189",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 190,
+  "group": "sc190",
+  "speakers": [
+   "Crew",
+   "Misato",
+   "Koji"
+  ]
+ },
+ {
+  "scene": 191,
+  "group": "sc191",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 192,
+  "group": "sc192",
+  "speakers": [
+   "Hayato",
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Hayato",
+   "Ryoma",
+   "Hyoma",
+   "Juzo",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 193,
+  "group": "sc193",
+  "speakers": [
+   "Kamille",
+   "Haman"
+  ]
+ },
+ {
+  "scene": 194,
+  "group": "sc194",
+  "speakers": [
+   "Quattro",
+   "Haman"
+  ]
+ },
+ {
+  "scene": 195,
+  "group": "sc195",
+  "speakers": [
+   "Haman",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 196,
+  "group": "sc196",
+  "speakers": [
+   "Haman"
+  ]
+ },
+ {
+  "scene": 197,
+  "group": "sc197",
+  "speakers": [
+   "Haman",
+   "Quattro",
+   "Judau",
+   "Kamille"
+  ]
+ },
+ {
+  "scene": 198,
+  "group": "sc198",
+  "speakers": [
+   "Tetsuya",
+   "Koji",
+   "Dark General"
+  ]
+ },
+ {
+  "scene": 199,
+  "group": "sc199",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 200,
+  "group": "sc200",
+  "speakers": [
+   "Baron Ashura",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Kosuke",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 201,
+  "group": "sc201",
+  "speakers": [
+   "Baron Ashura",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Misato",
+   "Ritsuko"
+  ]
+ },
+ {
+  "scene": 202,
+  "group": "sc202",
+  "speakers": [
+   "Misato",
+   "Ritsuko",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Hayato",
+   "Benkei",
+   "Kosuke",
+   "Ryo",
+   "Masato"
+  ]
+ },
+ {
+  "scene": 203,
+  "group": "sc203",
+  "speakers": [
+   "Iron Mask",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 204,
+  "group": "sc204",
+  "speakers": [
+   "Baron Ashura",
+   "Iron Mask",
+   "Dark General"
+  ]
+ },
+ {
+  "scene": 205,
+  "group": "sc205",
+  "speakers": [
+   "Dark General",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 206,
+  "group": "sc206",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Dark General"
+  ]
+ },
+ {
+  "scene": 207,
+  "group": "sc207",
+  "speakers": [
+   "Dark General",
+   "Tetsuya",
+   "Baron Ashura"
+  ]
+ },
+ {
+  "scene": 208,
+  "group": "sc208",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 209,
+  "group": "sc209",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 210,
+  "group": "sc210",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Kosuke",
+   "Chizuru",
+   "Akira",
+   "Shinobu",
+   "Masato",
+   "Ryo",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Shapiro"
+  ]
+ },
+ {
+  "scene": 211,
+  "group": "sc211",
+  "speakers": [
+   "Shapiro",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 212,
+  "group": "sc212",
+  "speakers": [
+   "Shapiro",
+   "Sara",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 213,
+  "group": "sc213",
+  "speakers": [
+   "Shapiro",
+   "Sara",
+   "Shinobu",
+   "Masato",
+   "Ryo",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 214,
+  "group": "sc214",
+  "speakers": [
+   "Misato"
+  ]
+ },
+ {
+  "scene": 215,
+  "group": "sc215",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 216,
+  "group": "sc216",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 217,
+  "group": "sc217",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 218,
+  "group": "sc218",
+  "speakers": [
+   "Crew",
+   "Misato",
+   "Hayato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 219,
+  "group": "sc219",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 220,
+  "group": "sc220",
+  "speakers": [
+   "Gore",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 221,
+  "group": "sc221",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Gore",
+   "Ryoma"
+  ]
+ },
+ {
+  "scene": 222,
+  "group": "sc222",
+  "speakers": [
+   "Gore"
+  ]
+ },
+ {
+  "scene": 223,
+  "group": "sc223",
+  "speakers": [
+   "Scirocco",
+   "Kamille",
+   "Quattro"
+  ]
+ },
+ {
+  "scene": 224,
+  "group": "sc224",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 225,
+  "group": "sc225",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 226,
+  "group": "sc226",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 227,
+  "group": "sc227",
+  "speakers": [
+   "Scirocco"
+  ]
+ },
+ {
+  "scene": 228,
+  "group": "sc228",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 229,
+  "group": "sc229",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 230,
+  "group": "sc230",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hayato",
+   "Benkei",
+   "Hyoma",
+   "Juzo",
+   "Akira",
+   "Shinobu",
+   "Ryo",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 231,
+  "group": "sc231",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 232,
+  "group": "sc232",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 233,
+  "group": "sc233",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 234,
+  "group": "sc234",
+  "speakers": [
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 235,
+  "group": "sc235",
+  "speakers": [
+   "Pilot",
+   "Sayaka"
+  ]
+ },
+ {
+  "scene": 236,
+  "group": "sc236",
+  "speakers": [
+   "Tetsuya",
+   "Koji",
+   "Prof. Yumi",
+   "Baron Ashura",
+   "Iron Mask"
+  ]
+ },
+ {
+  "scene": 237,
+  "group": "sc237",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Prof. Yumi"
+  ]
+ },
+ {
+  "scene": 238,
+  "group": "sc238",
+  "speakers": [
+   "Judau",
+   "Amuro",
+   "Kamille"
+  ]
+ },
+ {
+  "scene": 239,
+  "group": "sc239",
+  "speakers": [
+   "Amuro",
+   "Hayato",
+   "Kamille",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 240,
+  "group": "sc240",
+  "speakers": [
+   "Shiro",
+   "Dr. Saotome",
+   "Ryoma",
+   "Musashi",
+   "Hayato",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 241,
+  "group": "sc241",
+  "speakers": [
+   "Shinobu",
+   "Hyoma",
+   "Masato",
+   "Kosuke",
+   "Sara",
+   "Chizuru",
+   "Daisaku",
+   "Ryo",
+   "Dr. Hazuki",
+   "Dr. Yotsuya"
+  ]
+ },
+ {
+  "scene": 242,
+  "group": "sc242",
+  "speakers": [
+   "Misato",
+   "Ritsuko",
+   "Akira",
+   "Higashiyama",
+   "Asuka",
+   "Mari",
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 243,
+  "group": "sc243",
+  "speakers": [
+   "Ritsuko",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 244,
+  "group": "sc244",
+  "speakers": [
+   "Kamille",
+   "Misato",
+   "Hyoma",
+   "Shinobu",
+   "Judau",
+   "Masato",
+   "Asuka",
+   "Ryo",
+   "Shiro",
+   "Akira",
+   "Ryoma",
+   "Chizuru",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 245,
+  "group": "sc245",
+  "speakers": [
+   "Hyoma",
+   "Kosuke",
+   "Asuka",
+   "Tetsuya",
+   "Misato",
+   "Hayato",
+   "Amuro",
+   "Kamille",
+   "Shinobu",
+   "Masato",
+   "Sara",
+   "Ryo",
+   "Shiro"
+  ]
+ },
+ {
+  "scene": 246,
+  "group": "sc246",
+  "speakers": [
+   "Misato",
+   "Ritsuko"
+  ]
+ },
+ {
+  "scene": 247,
+  "group": "sc247",
+  "speakers": [
+   "Sayaka",
+   "Koji",
+   "Tetsuya",
+   "Misato",
+   "Juzo",
+   "Prof. Yumi",
+   "Ryo",
+   "Masato",
+   "Shiro",
+   "Sara"
+  ]
+ },
+ {
+  "scene": 248,
+  "group": "sc248",
+  "speakers": [
+   "Janera",
+   "Dangel",
+   "Shapiro"
+  ]
+ },
+ {
+  "scene": 249,
+  "group": "sc249",
+  "speakers": [
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 250,
+  "group": "sc250",
+  "speakers": [
+   "Misato",
+   "Hayato",
+   "Heero",
+   "Asuka",
+   "Amuro",
+   "Daisaku",
+   "Koji",
+   "Chizuru",
+   "Kamille",
+   "Shinji",
+   "Musashi",
+   "Shiro",
+   "Judau",
+   "Rei",
+   "Kosuke",
+   "Sara"
+  ]
+ },
+ {
+  "scene": 251,
+  "group": "sc251",
+  "speakers": [
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 252,
+  "group": "sc252",
+  "speakers": [
+   "Zechs"
+  ]
+ },
+ {
+  "scene": 253,
+  "group": "sc253",
+  "speakers": [
+   "Hayato",
+   "Hyoma",
+   "Amuro",
+   "Shinobu",
+   "Misato",
+   "Ryoma",
+   "Hayato",
+   "Asuka",
+   "Juzo",
+   "Koji",
+   "Masato",
+   "Tetsuya",
+   "Kosuke"
+  ]
+ },
+ {
+  "scene": 254,
+  "group": "sc254",
+  "speakers": [
+   "Gore",
+   "Galeli"
+  ]
+ },
+ {
+  "scene": 255,
+  "group": "sc255",
+  "speakers": [
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 256,
+  "group": "sc256",
+  "speakers": [
+   "Crew",
+   "Misato",
+   "Hayato",
+   "Asuka",
+   "Kamille",
+   "Koji",
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 257,
+  "group": "sc257",
+  "speakers": [
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 258,
+  "group": "sc258",
+  "speakers": [
+   "Akira",
+   "Sharkin"
+  ]
+ },
+ {
+  "scene": 259,
+  "group": "sc259",
+  "speakers": [
+   "Higashiyama",
+   "Misato",
+   "Koji",
+   "Tetsuya",
+   "Hyoma",
+   "Juzo",
+   "Chizuru",
+   "Ryo",
+   "Ryoma",
+   "Hayato",
+   "Kosuke",
+   "Amuro",
+   "Akira",
+   "Mari"
+  ]
+ },
+ {
+  "scene": 260,
+  "group": "sc260",
+  "speakers": [
+   "Shiro",
+   "Shinobu",
+   "Kosuke",
+   "Hyoma",
+   "Kamille",
+   "Heero"
+  ]
+ },
+ {
+  "scene": 261,
+  "group": "sc261",
+  "speakers": [
+   "Aina",
+   "Shiro",
+   "Misato",
+   "Amuro",
+   "Judau",
+   "Kamille",
+   "Hayato"
+  ]
+ },
+ {
+  "scene": 262,
+  "group": "sc262",
+  "speakers": [
+   "Zechs",
+   "Quattro"
+  ]
+ },
+ {
+  "scene": 263,
+  "group": "sc263",
+  "speakers": [
+   "Shapiro",
+   "Janera"
+  ]
+ },
+ {
+  "scene": 264,
+  "group": "sc264",
+  "speakers": [
+   "Dangel",
+   "Misato",
+   "Hayato",
+   "Hyoma",
+   "Juzo",
+   "Chizuru",
+   "Shinobu"
+  ]
+ },
+ {
+  "scene": 265,
+  "group": "sc265",
+  "speakers": [
+   "Janera",
+   "Shapiro"
+  ]
+ },
+ {
+  "scene": 266,
+  "group": "sc266",
+  "speakers": [
+   "Dr. Yotsuya",
+   "Hyoma",
+   "Chizuru",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 267,
+  "group": "sc267",
+  "speakers": [
+   "Koji",
+   "Shinji",
+   "Ryoma",
+   "Aina",
+   "Quattro",
+   "Misato",
+   "Zechs",
+   "Amuro",
+   "Hayato"
+  ]
+ },
+ {
+  "scene": 268,
+  "group": "sc268",
+  "speakers": [
+   "Ritsuko",
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 269,
+  "group": "sc269",
+  "speakers": [
+   "Bask",
+   "Scirocco"
+  ]
+ },
+ {
+  "scene": 270,
+  "group": "sc270",
+  "speakers": [
+   "Misato",
+   "Hayato",
+   "Hyoma",
+   "Sara",
+   "Kamille",
+   "Heero",
+   "Zechs",
+   "Aina",
+   "Quattro",
+   "Judau"
+  ]
+ },
+ {
+  "scene": 271,
+  "group": "sc271",
+  "speakers": [
+   "Crew",
+   "Misato",
+   "Amuro",
+   "Shiro",
+   "Kamille",
+   "Zechs",
+   "Heero",
+   "Quattro"
+  ]
+ },
+ {
+  "scene": 272,
+  "group": "sc272",
+  "speakers": [
+   "Hayato",
+   "Amuro",
+   "Shiro",
+   "Koji",
+   "Juzo",
+   "Tetsuya",
+   "Misato",
+   "Ritsuko",
+   "Quattro"
+  ]
+ },
+ {
+  "scene": 273,
+  "group": "sc273",
+  "speakers": [
+   "Hayato",
+   "Misato",
+   "Koji",
+   "Tetsuya"
+  ]
+ },
+ {
+  "scene": 274,
+  "group": "sc274",
+  "speakers": [
+   "Kamille",
+   "Zechs",
+   "Hyoma",
+   "Janera",
+   "Juzo",
+   "Daisaku",
+   "Koji",
+   "Chizuru",
+   "Misato",
+   "Crew",
+   "Hayato",
+   "Ryoma",
+   "Benkei",
+   "Kosuke"
+  ]
+ },
+ {
+  "scene": 275,
+  "group": "sc275",
+  "speakers": [
+   "Sara",
+   "Shinobu",
+   "Ryo",
+   "Masato"
+  ]
+ },
+ {
+  "scene": 276,
+  "group": "sc276",
+  "speakers": [
+   "Shiro",
+   "Akira",
+   "Heero",
+   "Amuro",
+   "Hayato",
+   "Quattro",
+   "Crew",
+   "Judau",
+   "Ritsuko",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 277,
+  "group": "sc277",
+  "speakers": [
+   "Titan",
+   "Bask"
+  ]
+ },
+ {
+  "scene": 278,
+  "group": "sc278",
+  "speakers": [
+   "Dino Guard",
+   "Galeli",
+   "Gore",
+   "Scirocco"
+  ]
+ },
+ {
+  "scene": 279,
+  "group": "sc279",
+  "speakers": [
+   "Titan",
+   "Bask"
+  ]
+ },
+ {
+  "scene": 280,
+  "group": "sc280",
+  "speakers": [
+   "Tetsuya",
+   "Shiro",
+   "Aina",
+   "Quattro",
+   "Misato",
+   "Kamille",
+   "Ryoma",
+   "Koji",
+   "Benkei",
+   "Hayato",
+   "Hayato",
+   "Ritsuko",
+   "Scirocco"
+  ]
+ },
+ {
+  "scene": 281,
+  "group": "sc281",
+  "speakers": [
+   "Ryoma",
+   "Hayato",
+   "Benkei"
+  ]
+ },
+ {
+  "scene": 282,
+  "group": "sc282",
+  "speakers": [
+   "Misato",
+   "Kamille",
+   "Kosuke",
+   "Ryo",
+   "Chizuru",
+   "Ritsuko",
+   "Akira",
+   "Ryoma",
+   "Amuro"
+  ]
+ },
+ {
+  "scene": 283,
+  "group": "sc283",
+  "speakers": [
+   "Fuyutsuki",
+   "Gendo"
+  ]
+ },
+ {
+  "scene": 284,
+  "group": "sc284",
+  "speakers": [
+   "Misato",
+   "Asuka",
+   "Ritsuko",
+   "Shinji",
+   "Amuro"
+  ]
+ },
+ {
+  "scene": 285,
+  "group": "sc285",
+  "speakers": [
+   "Koji",
+   "Ryoma",
+   "Chizuru",
+   "Misato",
+   "Voice",
+   "Kamille",
+   "Amuro",
+   "Ritsuko",
+   "Sara",
+   "Shinobu",
+   "Hyoma",
+   "Kosuke",
+   "Akira",
+   "Tetsuya",
+   "Masato",
+   "Judau",
+   "Zechs",
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 286,
+  "group": "sc286",
+  "speakers": [
+   "Koji",
+   "Shinji",
+   "Kamille",
+   "Shinobu",
+   "Tetsuya",
+   "Heero",
+   "Judau",
+   "Quattro",
+   "Amuro",
+   "Hyoma",
+   "Akira",
+   "Ryoma",
+   "Shiro",
+   "Misato"
+  ]
+ },
+ {
+  "scene": 287,
+  "group": "sc287",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 288,
+  "group": "sc288",
+  "speakers": [
+   "Tetsuya",
+   "Koji",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 289,
+  "group": "sc289",
+  "speakers": [
+   "Ryoma",
+   "Koji",
+   "Tetsuya",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 290,
+  "group": "sc290",
+  "speakers": [
+   "Ryoma",
+   "Koji",
+   "Tetsuya",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 291,
+  "group": "sc291",
+  "speakers": [
+   "Hyoma",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 292,
+  "group": "sc292",
+  "speakers": [
+   "Akira",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 293,
+  "group": "sc293",
+  "speakers": [
+   "Akira",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 294,
+  "group": "sc294",
+  "speakers": [
+   "Shinobu",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 295,
+  "group": "sc295",
+  "speakers": [
+   "Shinobu",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 296,
+  "group": "sc296",
+  "speakers": [
+   "Rei"
+  ]
+ },
+ {
+  "scene": 297,
+  "group": "sc297",
+  "speakers": [
+   "Rei",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 298,
+  "group": "sc298",
+  "speakers": [
+   "Shinji"
+  ]
+ },
+ {
+  "scene": 299,
+  "group": "sc299",
+  "speakers": [
+   "Shinji",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 300,
+  "group": "sc300",
+  "speakers": [
+   "Asuka"
+  ]
+ },
+ {
+  "scene": 301,
+  "group": "sc301",
+  "speakers": [
+   "Asuka",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 302,
+  "group": "sc302",
+  "speakers": [
+   "Amuro",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 303,
+  "group": "sc303",
+  "speakers": [
+   "Kamille",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 304,
+  "group": "sc304",
+  "speakers": [
+   "Judau",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 305,
+  "group": "sc305",
+  "speakers": [
+   "Judau",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 306,
+  "group": "sc306",
+  "speakers": [
+   "Amuro",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 307,
+  "group": "sc307",
+  "speakers": [
+   "Amuro"
+  ]
+ },
+ {
+  "scene": 308,
+  "group": "sc308",
+  "speakers": [
+   "Heero",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 309,
+  "group": "sc309",
+  "speakers": [
+   "Heero",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 310,
+  "group": "sc310",
+  "speakers": [
+   "Shiro",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 311,
+  "group": "sc311",
+  "speakers": [
+   "Quattro",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Aina",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 312,
+  "group": "sc312",
+  "speakers": [
+   "Aina",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Zechs",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 313,
+  "group": "sc313",
+  "speakers": [
+   "Zechs",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Char",
+   "Haman",
+   "Scirocco",
+   "Ginias",
+   "Shapiro",
+   "Dangel",
+   "Gore",
+   "Sharkin",
+   "Dark General",
+   "Baron Ashura",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 314,
+  "group": "sc314",
+  "speakers": [
+   "Dangel",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 315,
+  "group": "sc315",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 316,
+  "group": "sc316",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 317,
+  "group": "sc317",
+  "speakers": [
+   "Ginias",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 318,
+  "group": "sc318",
+  "speakers": [
+   "Haman",
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ },
+ {
+  "scene": 319,
+  "group": "sc319",
+  "speakers": [
+   "Koji",
+   "Tetsuya",
+   "Ryoma",
+   "Hyoma",
+   "Akira",
+   "Shinobu",
+   "Rei",
+   "Shinji",
+   "Asuka",
+   "Amuro",
+   "Kamille",
+   "Judau",
+   "Heero",
+   "Shiro",
+   "Quattro",
+   "Aina",
+   "Zechs",
+   "Titan",
+   "Zeon Remnant",
+   "Neo Zeon",
+   "OZ Soldier",
+   "Muge Soldier"
+  ]
+ }
+]

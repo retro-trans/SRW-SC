@@ -1,0 +1,132 @@
+{
+  "source": "Native scene 0. Seconds relative to first visible clouds at sample 34. Sampling resolution 20 NTSC fields, about 0.334 s. Native game events control display.",
+  "run": "work/ui/timing14",
+  "cues": [
+    {
+      "index": 0,
+      "start": 13.013,
+      "end": 16.35,
+      "text": "...Far East Alpha.\nFar East Alpha."
+    },
+    {
+      "index": 1,
+      "start": 16.35,
+      "end": 27.694,
+      "text": "Blue Robin here. Position R0257.\nPoor visibility. Please advise."
+    },
+    {
+      "index": 2,
+      "start": 22.022,
+      "end": 30.697,
+      "text": "Far East Alpha, roger.\nStay on course and transmit\nsurvey data in real time."
+    },
+    {
+      "index": 3,
+      "start": 28.028,
+      "end": 38.038,
+      "text": "Blue Robin, roger."
+    },
+    {
+      "index": 4,
+      "start": 31.698,
+      "end": 41.375,
+      "text": "...The wind's picking up.\nWe'll have trouble just flying,\nlet alone running a survey."
+    },
+    {
+      "index": 5,
+      "start": 38.038,
+      "end": 44.711,
+      "text": "Complain later. Start the scan."
+    },
+    {
+      "index": 6,
+      "start": 41.375,
+      "end": 44.711,
+      "text": "Roger. All sensors online."
+    },
+    {
+      "index": 7,
+      "start": 48.715,
+      "end": 56.056,
+      "text": "How's the radar?"
+    },
+    {
+      "index": 8,
+      "start": 51.385,
+      "end": 54.054,
+      "text": "So far, nothing..."
+    },
+    {
+      "index": 9,
+      "start": 54.388,
+      "end": 58.392,
+      "text": "What's that?!"
+    },
+    {
+      "index": 10,
+      "start": 56.056,
+      "end": 58.725,
+      "text": "What is it?!"
+    },
+    {
+      "index": 11,
+      "start": 69.069,
+      "end": 72.739,
+      "text": "N-no way!\nThe radar's clear, but...!"
+    },
+    {
+      "index": 12,
+      "start": 72.739,
+      "end": 82.082,
+      "text": "Something that big...!"
+    },
+    {
+      "index": 13,
+      "start": 76.076,
+      "end": 78.412,
+      "text": "Th-that's..."
+    },
+    {
+      "index": 14,
+      "start": 78.412,
+      "end": 82.416,
+      "text": "It looks just like...!!"
+    },
+    {
+      "index": 15,
+      "start": 84.418,
+      "end": 93.093,
+      "text": "Wh-what's wrong?!"
+    },
+    {
+      "index": 16,
+      "start": 86.42,
+      "end": 93.093,
+      "text": "Engine power dropping!\nInstruments dead!\nI-if this keeps up, we'll...!"
+    },
+    {
+      "index": 17,
+      "start": 95.429,
+      "end": 105.105,
+      "text": "...Come in, Blue Robin!\nCome in!"
+    },
+    {
+      "index": 18,
+      "start": 100.767,
+      "end": 105.439,
+      "text": "We've lost Blue Robin.\nPatching in satellite images."
+    },
+    {
+      "index": 19,
+      "start": 114.114,
+      "end": 117.451,
+      "text": "Invisible to radar..."
+    },
+    {
+      "index": 20,
+      "start": 117.451,
+      "end": 121.121,
+      "text": "A giant sword...?"
+    }
+  ]
+}
